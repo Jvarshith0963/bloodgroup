@@ -1,0 +1,6 @@
+best_convnext_tiny.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
